@@ -36,9 +36,9 @@
 
 **Links:**
 <br>
-Links built into document rather than commented. Multiple link iterations (rather than first iteration only).
+Links built into google document rather than commented. Multiple link iterations (rather than first iteration only).
 
-**Autyline:** 
+**Author byline:** 
 <br>
 	Brief description of person and their role in PublicNTP. 10-30 words.
 
